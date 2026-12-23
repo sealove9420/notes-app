@@ -1,0 +1,1 @@
+{"dependencies":{"ws":"^8.18.0"},"engines":{"node":">=20"},"name":"notes-app","private":true,"scripts":{"build":"echo ok","start":"node app.mjs"},"type":"module","version":"1.0.0"}
